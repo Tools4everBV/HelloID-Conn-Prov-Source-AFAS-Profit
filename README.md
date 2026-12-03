@@ -80,6 +80,13 @@ The following GetConnectors are required by HelloID when the system is defined a
 *	Tools4ever - HelloID - T4E_HelloID_Groups_v2
 *	Tools4ever - HelloID - T4E_HelloID_UserGroups_v2
 
+### Target
+
+When AFAS is also used as target system, the target connectors use their own GetConnectors. These are maintained in the target connector repositories:
+
+*	Tools4ever - HelloID - T4E_HelloID_Target_Users: [HelloID-Conn-Prov-Target-AFAS-Profit-Users](https://github.com/Tools4everBV/HelloID-Conn-Prov-Target-AFAS-Profit-Users)
+*	Tools4ever - HelloID - T4E_HelloID_Target_Employees: [HelloID-Conn-Prov-Target-AFAS-Profit-Employees](https://github.com/Tools4everBV/HelloID-Conn-Prov-Target-AFAS-Profit-Employees)
+
 ### Remarks
  - In view of GDPR, the persons private data, such as private email address and birthdate are not in the data collection by default. When needed for the implementation (e.g. for person aggregation), these properties will have to be added.
  - This connector only supports the use of either employments or positions, not a combination of both! So when using positions, all employees are required to have positions. for more information, please see the AFAS [documentation](https://help.afas.nl/help/nl/se/Hrm_Config_OrgCht_Format.htm#o46970:~:text=van%20de%20functieregel.-,Ontbrekende%20formatieregels,-Als%20je%20de).
