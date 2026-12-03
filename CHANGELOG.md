@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com), and this project adheres to [Semantic Versioning](https://semver.org).
 
+## [3.0.1] - 2026-12-03
+
+### Changed
+
+- README: added a reference to the GetConnectors of the AFAS target connectors
+
 ## [3.0.0] - 2026-09-29
 
 ### Changed
